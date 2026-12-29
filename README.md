@@ -1,9 +1,9 @@
-# JBB-Intern
+## Vedant Parag Patil
 
-This repository is created for Git and GitHub
-collaboration practice during the internship.
+I am a Computer Science and Design Engineering student.
 
-## Intern Introductions
+My interests include Software Development, Artificial Intelligence, Machine learning, Generative AI, and AI Agents. I enjoy solving real-world problems and exploring new technologies.
 
-Interns can add their names and short bios
-by creating branches and submitting pull requests.
+During my internship at JBB, I look forward to gaining practical
+industry experience, improving my technical skills, and learning
+professional software development and collaboration practices.
