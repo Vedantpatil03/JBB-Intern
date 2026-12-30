@@ -1,0 +1,51 @@
+Ticket_ID,Description,Category,Urgency,Status
+TKT-001,Application crashes frequently,Technical,High,In Progress
+TKT-002,Password reset not working,Authentication,Low,Resolved
+TKT-003,Application not responding,Technical,Low,Resolved
+TKT-004,Unable to update profile,Account,Low,Open
+TKT-005,Password reset not working,Authentication,High,Resolved
+TKT-006,Application not responding,Technical,Low,Resolved
+TKT-007,Unable to connect to server,Network,Low,In Progress
+TKT-008,VPN connection failed,Network,Low,Open
+TKT-009,Account settings not saved,Account,Medium,Open
+TKT-010,Account locked,Authentication,Low,Open
+TKT-011,Unable to update profile,Account,Medium,In Progress
+TKT-012,VPN connection failed,Network,Low,Resolved
+TKT-013,Profile picture not updating,Account,Low,In Progress
+TKT-014,Application not responding,Technical,Medium,Resolved
+TKT-015,VPN connection failed,Network,High,Open
+TKT-016,Application crashes frequently,Technical,High,Open
+TKT-017,Payment failed,Billing,Low,Open
+TKT-018,Account settings not saved,Account,Medium,Resolved
+TKT-019,Incorrect invoice amount,Billing,Medium,In Progress
+TKT-020,Account locked,Authentication,High,Resolved
+TKT-021,Application not responding,Technical,High,Open
+TKT-022,Connection timed out,Network,Low,In Progress
+TKT-023,Account settings not saved,Account,High,Resolved
+TKT-024,Connection timed out,Network,High,In Progress
+TKT-025,Website loading slowly,Technical,Low,In Progress
+TKT-026,Account settings not saved,Account,Low,Open
+TKT-027,VPN connection failed,Network,Low,Resolved
+TKT-028,Unable to delete account,Account,High,In Progress
+TKT-029,Account locked,Authentication,Low,Open
+TKT-030,Network authentication failed,Network,Medium,Resolved
+TKT-031,Unable to connect to server,Network,High,In Progress
+TKT-032,Incorrect invoice amount,Billing,Low,Resolved
+TKT-033,Unable to update profile,Account,Low,Open
+TKT-034,Password reset not working,Authentication,High,In Progress
+TKT-035,Internet connection unstable,Network,Medium,In Progress
+TKT-036,Unable to connect to server,Network,High,In Progress
+TKT-037,Internet connection unstable,Network,High,Resolved
+TKT-038,Application not responding,Technical,Medium,Resolved
+TKT-039,Payment failed,Billing,Medium,In Progress
+TKT-040,OTP not received,Authentication,Low,Resolved
+TKT-041,Subscription renewal failed,Billing,Low,Resolved
+TKT-042,Unable to upload files,Technical,High,Resolved
+TKT-043,Connection timed out,Network,Low,In Progress
+TKT-044,Invalid login credentials,Authentication,High,Open
+TKT-045,VPN connection failed,Network,Medium,Open
+TKT-046,Unable to upload files,Technical,Medium,Open
+TKT-047,Website loading slowly,Technical,High,Open
+TKT-048,Server error occurred,Technical,Low,Resolved
+TKT-049,Password reset not working,Authentication,High,In Progress
+TKT-050,Connection timed out,Network,Medium,Resolved
