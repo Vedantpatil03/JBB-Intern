@@ -1,8 +1,6 @@
 
 # Support Ticket Data Analysis
 
-## JBB Technologies - Internship Day 2 (AI/ML)
-
 ## Project Overview
 
 This project demonstrates Python programming, file handling,
