@@ -7,3 +7,8 @@ collaboration practice during the internship.
 
 Interns can add their names and short bios
 by creating branches and submitting pull requests.
+
+## PR REVIERS DETAILS
+
+NAME: shrinivas munjale
+intern at jbb technologies 
